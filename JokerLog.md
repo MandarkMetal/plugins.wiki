@@ -6,7 +6,7 @@ Add to your HTML file:
 Just init the class in your js file, like this:
 `JokerLog.init();`
 
-List of Functions:\n
+List of Functions:<br>
 `JokerLog.logCommon(msg);`
 `JokerLog.logDanger(msg);`
 `JokerLog.logWarn(msg);`
